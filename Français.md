@@ -8,7 +8,18 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 - Il ne vous reste plus qu'à lancer le jeu avec le bouton **Lancer Ygopro** !
 # Installation manuelle
 - Modifiez le fichier **configs.json** avec un programme comme Notepad ++ dans le dossier **config**
-- Ajouter à la ligne 31
+- Ajouter après 
+```
+{
+      "url": "https://github.com/ProjectIgnis/Puzzles",
+      "repo_name": "Project Ignis puzzles",
+      "repo_path": "./puzzles/Canon collection",
+      "has_core": false,
+      "should_update": true,
+      "should_read": true
+    },
+```
+
 ```json
 {
       "url": "https://github.com/Team13fr/IgnisMulti",
@@ -85,10 +96,10 @@ exemple :
       "roomlistport": 7922
     },
     {
-      "name": "NA Pacific (Casual)",
-      "address": "73.240.71.103",
+      "name": "US West (Casual)",
+      "address": "146.71.79.166",
       "duelport": 7911,
-      "roomaddress": "73.240.71.103",
+      "roomaddress": "146.71.79.166",
       "roomlistport": 7922
     }
   ],
