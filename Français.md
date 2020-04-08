@@ -5,19 +5,23 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 - Choisissez votre langue en haut à droite.
 - Allez dans le menu **Ygopro Multi**.
 - Avec le  bouton **Parcourir** sélectioner EDOPro.exe dans son dossier d'installation.
-- Il ne vous reste plus qu'à lancer le jeu avec le bouton **Lancer Ygopro** !
-# Installation manuelle
+- Lancer le jeu avec le bouton **Lancer Ygopro** !
+
+# Au premier lancement
+- Attendez la fin de la mise à jour du téléchargement des langues. (Progression en haut à gauche dans l'onglet "**Repositories**")
+[![Repositories](https://puu.sh/FuSmK/479079320d.png)](#)
+- **Relancez** EDOPro et sélectionnez votre langue dans les options. (raccourci : **CTRL + O**)
+
+## Installation manuelle
+### Moyen facile (non recommandé) :
+ - Remplacez le fichier **configs.json** par ce fichier : [Télécharger](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
+
+### Utilisateur avancé (recommandé) : 
 - Modifiez le fichier **configs.json** avec un programme comme Notepad ++ dans le dossier **config**
-- Ajouter après 
+- Ajouter après:
 ```
 {
-      "url": "https://github.com/ProjectIgnis/Puzzles",
-      "repo_name": "Project Ignis puzzles",
-      "repo_path": "./puzzles/Canon collection",
-      "has_core": false,
-      "should_update": true,
-      "should_read": true
-    },
+  "repos": [
 ```
 
 ```json
@@ -29,12 +33,21 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
       "data_path": "",
       "should_update": true,
       "should_read": true
-    }
+    },
 ```
 exemple :
 ```json
 {
   "repos": [
+	{
+      "url": "https://github.com/Team13fr/IgnisMulti",
+      "repo_name": "Team13.fr Multilanguage updates",
+      "repo_path": "./config/languages",
+      "has_core": false,
+      "data_path": "",
+      "should_update": true,
+      "should_read": true
+    },
     {
       "url": "https://github.com/ProjectIgnis/DeltaHopeHarbinger",
       "repo_name": "Project Ignis updates",
@@ -60,15 +73,6 @@ exemple :
       "repo_name": "Project Ignis puzzles",
       "repo_path": "./puzzles/Canon collection",
       "has_core": false,
-      "should_update": true,
-      "should_read": true
-    },
-    {
-      "url": "https://github.com/Team13fr/IgnisMulti",
-      "repo_name": "Team13.fr Multilanguage updates",
-      "repo_path": "./config/languages",
-      "has_core": false,
-      "data_path": "",
       "should_update": true,
       "should_read": true
     }
