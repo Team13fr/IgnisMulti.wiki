@@ -15,10 +15,10 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 
 ## Installation manuelle
 ### Moyen facile (non recommandé) :
- - Remplacez le fichier **configs.json** par ce fichier : [Télécharger](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
+ - Remplacez le fichier **configs.json** dans le dossier **config** par ce fichier : [Télécharger](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
 
 ### Utilisateur avancé (recommandé) : 
-- Modifiez le fichier **configs.json** avec un programme comme Notepad ++ dans le dossier **config**
+- Modifiez le fichier **configs.json** avec un programme comme Notepad ++ dans le dossier **config**.
 - Ajouter après:
 ```
 {
