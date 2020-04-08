@@ -1,6 +1,6 @@
 # Ygopro Multi
 La herramienta de traducción está disponible directamente en Pipas APP, una aplicación multiplataforma que reúne todos los servicios de nuestro equipo. Ygopro Multi es más simple de instalar y se actualizará con más frecuencia.
-- Descargue Pipas APP aquí:[https://team13.fr/pipas/#télécharger](https://team13.fr/pipas/#télécharger)
+- Descargue Pipas APP aquí: [https://team13.fr/pipas/#télécharger](https://team13.fr/pipas/#télécharger)
 - Instala la aplicación.
 - Elija su idioma en la esquina superior derecha.
 - Vaya al menú **Ygopro Multi**.
@@ -15,7 +15,7 @@ La herramienta de traducción está disponible directamente en Pipas APP, una ap
 
 ## Instalación manual
 ### Manera fácil (no recomendado) :
-   - Reemplace el archivo **configs.json** con este archivo : [Descargar](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
+   - Reemplace el archivo **configs.json** en la carpeta **config** con este archivo : [Descargar](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
 
 ### Usuario avanzado (recomendado):
 - Edite el archivo **configs.json** con un programa como Notepad ++ en la carpeta **config**
