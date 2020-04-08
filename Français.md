@@ -8,7 +8,8 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 - Lancer le jeu avec le bouton **Lancer Ygopro** !
 
 # Au premier lancement
-- Attendez la fin de la mise à jour du téléchargement des langues. (Progression en haut à gauche dans l'onglet "**Repositories**")
+- Attendez la fin de la mise à jour du téléchargement des langues. (Progression en haut à gauche dans l'onglet "**Repositories**")  
+
 [![Repositories](https://puu.sh/FuSmK/479079320d.png)](#)
 - **Relancez** EDOPro et sélectionnez votre langue dans les options. (raccourci : **CTRL + O**)
 
