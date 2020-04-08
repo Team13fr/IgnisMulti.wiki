@@ -4,7 +4,7 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 - Installer l'application.
 - Choisissez votre langue en haut à droite.
 - Allez dans le menu **Ygopro Multi**.
-- Avec le  bouton **Parcourir** sélectioner EDOPro.exe dans son dossier d'installation.
+- Avec le  bouton **Parcourir** sélectionner EDOPro.exe dans son dossier d'installation.
 - Lancer le jeu avec le bouton **Lancer Ygopro** !
 
 # Au premier lancement
