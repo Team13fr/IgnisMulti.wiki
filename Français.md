@@ -7,6 +7,8 @@ L'outil de traductions est disponible directement sur Pipas APP une application 
 - Avec le  bouton **Parcourir** sélectionner EDOPro.exe dans son dossier d'installation.
 - Lancer le jeu avec le bouton **Lancer Ygopro** !
 
+**Error: failed to stat '././config/languages'** : Supprimer le répertoire languages dans le dossier **config** et relancez.
+
 # Au premier lancement
 - Attendez la fin de la mise à jour du téléchargement des langues. (Progression en haut à gauche dans l'onglet "**Repositories**")  
 
