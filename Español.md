@@ -16,5 +16,4 @@ La herramienta de traducción está disponible directamente en Pipas APP, una ap
 - **Reinicie** EDOPro y seleccione su idioma en las opciones. (acceso directo : **CTRL + O**)
 
 ## Instalación manual
-### Manera fácil :
-   - Pon el archivo **user_configs.json** en la carpeta **config** con este archivo : [Descargar](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing)
+   - Pon este archivo [(Descargar)](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing) **user_configs.json** en la carpeta **config**.
