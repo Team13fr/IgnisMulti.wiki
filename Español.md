@@ -1,4 +1,4 @@
-## instalación
+## Instalación
 - Pon este archivo [(Descargar)](https://drive.google.com/drive/folders/1clwKhk4AEbB82l_qwlsbn5WnzCEkUObo?usp=sharing) "**user_configs.json**" en la carpeta **ProjectIgnis\config**.
 
 ## En el primer lanzamiento
