@@ -8,7 +8,7 @@
 - **Relancez** EDOPro et sélectionnez votre langue dans les options. (raccourci : **CTRL + O**)
 
 ## Erreurs communes
-### Error: failed to stat '././config/languages'** 
+### Error: failed to stat '././config/languages' 
 Supprimer le répertoire languages dans le dossier **ProjectIgnis\config* et relancez.
 
 ### Une carte n'est pas traduite en français : 
